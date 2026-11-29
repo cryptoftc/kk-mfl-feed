@@ -682,6 +682,10 @@
       "status": "ROSTER"
      },
      {
+      "id": "9064",
+      "status": "ROSTER"
+     },
+     {
       "id": "17045",
       "status": "ROSTER"
      },
@@ -695,10 +699,6 @@
      },
      {
       "id": "16628",
-      "status": "INJURED_RESERVE"
-     },
-     {
-      "id": "17062",
       "status": "INJURED_RESERVE"
      },
      {
@@ -739,6 +739,10 @@
      },
      {
       "id": "17333",
+      "status": "TAXI_SQUAD"
+     },
+     {
+      "id": "17062",
       "status": "TAXI_SQUAD"
      }
     ],
@@ -930,10 +934,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "12610",
-      "status": "ROSTER"
-     },
-     {
       "id": "12676",
       "status": "ROSTER"
      },
@@ -967,10 +967,6 @@
      },
      {
       "id": "14840",
-      "status": "ROSTER"
-     },
-     {
-      "id": "15755",
       "status": "ROSTER"
      },
      {
@@ -1011,6 +1007,14 @@
      },
      {
       "id": "15757",
+      "status": "INJURED_RESERVE"
+     },
+     {
+      "id": "12610",
+      "status": "INJURED_RESERVE"
+     },
+     {
+      "id": "15755",
       "status": "INJURED_RESERVE"
      },
      {
