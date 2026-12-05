@@ -253,28 +253,6 @@
     "id": "0002"
    },
    {
-    "futureDraftPick": [
-     {
-      "originalPickFor": "0003",
-      "round": "1",
-      "year": "2029"
-     },
-     {
-      "originalPickFor": "0003",
-      "round": "2",
-      "year": "2029"
-     },
-     {
-      "originalPickFor": "0003",
-      "round": "3",
-      "year": "2029"
-     },
-     {
-      "originalPickFor": "0003",
-      "round": "4",
-      "year": "2029"
-     }
-    ],
     "id": "0003"
    },
    {
@@ -690,6 +668,26 @@
      },
      {
       "originalPickFor": "0011",
+      "round": "4",
+      "year": "2029"
+     },
+     {
+      "originalPickFor": "0003",
+      "round": "1",
+      "year": "2029"
+     },
+     {
+      "originalPickFor": "0003",
+      "round": "2",
+      "year": "2029"
+     },
+     {
+      "originalPickFor": "0003",
+      "round": "3",
+      "year": "2029"
+     },
+     {
+      "originalPickFor": "0003",
       "round": "4",
       "year": "2029"
      }

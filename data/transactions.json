@@ -3,6 +3,105 @@
  "transactions": {
   "transaction": [
    {
+    "activated": "12610,",
+    "deactivated": "",
+    "franchise": "0007",
+    "timestamp": "1796445723",
+    "type": "IR"
+   },
+   {
+    "activated": "",
+    "deactivated": "16269,",
+    "franchise": "0007",
+    "timestamp": "1796445246",
+    "type": "IR"
+   },
+   {
+    "demoted": "",
+    "franchise": "0005",
+    "promoted": "17081,",
+    "timestamp": "1796427546",
+    "type": "TAXI"
+   },
+   {
+    "activated": "",
+    "deactivated": "17045,",
+    "franchise": "0005",
+    "timestamp": "1796427533",
+    "type": "IR"
+   },
+   {
+    "franchise": "0004",
+    "timestamp": "1796413159",
+    "transaction": "16682,|17231,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "demoted": "17473,17543,",
+    "franchise": "0003",
+    "promoted": "",
+    "timestamp": "1796336239",
+    "type": "TAXI"
+   },
+   {
+    "demoted": "17463,",
+    "franchise": "0011",
+    "promoted": "",
+    "timestamp": "1796335870",
+    "type": "TAXI"
+   },
+   {
+    "expires": "1796860800",
+    "franchise": "0011",
+    "franchise1_gave_up": "15281,15754,15789,17103,17543,",
+    "franchise2": "0003",
+    "franchise2_gave_up": "BB_350,17501,17502,17497,13772,15332,17104,17463,FP_0003_2029_1,FP_0003_2029_2,FP_0003_2029_3,FP_0003_2029_4,",
+    "timestamp": "1796335712",
+    "type": "TRADE"
+   },
+   {
+    "activated": "16207,",
+    "deactivated": "17039,",
+    "franchise": "0009",
+    "timestamp": "1796305670",
+    "type": "IR"
+   },
+   {
+    "demoted": "",
+    "franchise": "0003",
+    "promoted": "17502,",
+    "timestamp": "1796305430",
+    "type": "TAXI"
+   },
+   {
+    "activated": "",
+    "deactivated": "17104,",
+    "franchise": "0003",
+    "timestamp": "1796305422",
+    "type": "IR"
+   },
+   {
+    "demoted": "17502,",
+    "franchise": "0003",
+    "promoted": "17104,",
+    "timestamp": "1796305408",
+    "type": "TAXI"
+   },
+   {
+    "demoted": "17463,17104,",
+    "franchise": "0003",
+    "promoted": "17473,17502,",
+    "timestamp": "1796305373",
+    "type": "TAXI"
+   },
+   {
+    "demoted": "",
+    "franchise": "0011",
+    "promoted": "17068,",
+    "timestamp": "1796270808",
+    "type": "TAXI"
+   },
+   {
     "demoted": "17538,",
     "franchise": "0001",
     "promoted": "17499,",

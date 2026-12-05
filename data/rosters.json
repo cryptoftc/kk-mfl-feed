@@ -326,10 +326,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "15332",
-      "status": "ROSTER"
-     },
-     {
       "id": "16593",
       "status": "ROSTER"
      },
@@ -350,15 +346,7 @@
       "status": "ROSTER"
      },
      {
-      "id": "17501",
-      "status": "ROSTER"
-     },
-     {
       "id": "17030",
-      "status": "ROSTER"
-     },
-     {
-      "id": "17104",
       "status": "ROSTER"
      },
      {
@@ -378,19 +366,23 @@
       "status": "ROSTER"
      },
      {
-      "id": "17497",
-      "status": "ROSTER"
-     },
-     {
-      "id": "13772",
-      "status": "ROSTER"
-     },
-     {
-      "id": "17463",
-      "status": "ROSTER"
-     },
-     {
       "id": "15331",
+      "status": "ROSTER"
+     },
+     {
+      "id": "15281",
+      "status": "ROSTER"
+     },
+     {
+      "id": "15754",
+      "status": "ROSTER"
+     },
+     {
+      "id": "15789",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17103",
       "status": "ROSTER"
      },
      {
@@ -434,7 +426,7 @@
       "status": "TAXI_SQUAD"
      },
      {
-      "id": "17502",
+      "id": "17543",
       "status": "TAXI_SQUAD"
      }
     ],
@@ -520,10 +512,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "17231",
-      "status": "ROSTER"
-     },
-     {
       "id": "17256",
       "status": "ROSTER"
      },
@@ -537,6 +525,10 @@
      },
      {
       "id": "16164",
+      "status": "ROSTER"
+     },
+     {
+      "id": "16682",
       "status": "ROSTER"
      },
      {
@@ -698,11 +690,11 @@
       "status": "ROSTER"
      },
      {
-      "id": "17045",
+      "id": "16186",
       "status": "ROSTER"
      },
      {
-      "id": "16186",
+      "id": "17081",
       "status": "ROSTER"
      },
      {
@@ -730,15 +722,15 @@
       "status": "INJURED_RESERVE"
      },
      {
+      "id": "17045",
+      "status": "INJURED_RESERVE"
+     },
+     {
       "id": "16626",
       "status": "TAXI_SQUAD"
      },
      {
       "id": "17072",
-      "status": "TAXI_SQUAD"
-     },
-     {
-      "id": "17081",
       "status": "TAXI_SQUAD"
      },
      {
@@ -942,10 +934,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "16269",
-      "status": "ROSTER"
-     },
-     {
       "id": "14102",
       "status": "ROSTER"
      },
@@ -1006,6 +994,10 @@
       "status": "ROSTER"
      },
      {
+      "id": "12610",
+      "status": "ROSTER"
+     },
+     {
       "id": "14109",
       "status": "INJURED_RESERVE"
      },
@@ -1026,11 +1018,11 @@
       "status": "INJURED_RESERVE"
      },
      {
-      "id": "12610",
+      "id": "15755",
       "status": "INJURED_RESERVE"
      },
      {
-      "id": "15755",
+      "id": "16269",
       "status": "INJURED_RESERVE"
      },
      {
@@ -1262,10 +1254,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "17039",
-      "status": "ROSTER"
-     },
-     {
       "id": "12141",
       "status": "ROSTER"
      },
@@ -1302,11 +1290,11 @@
       "status": "ROSTER"
      },
      {
-      "id": "16036",
-      "status": "INJURED_RESERVE"
+      "id": "16207",
+      "status": "ROSTER"
      },
      {
-      "id": "16207",
+      "id": "16036",
       "status": "INJURED_RESERVE"
      },
      {
@@ -1323,6 +1311,10 @@
      },
      {
       "id": "14789",
+      "status": "INJURED_RESERVE"
+     },
+     {
+      "id": "17039",
       "status": "INJURED_RESERVE"
      },
      {
@@ -1494,14 +1486,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "15281",
-      "status": "ROSTER"
-     },
-     {
-      "id": "15789",
-      "status": "ROSTER"
-     },
-     {
       "id": "16189",
       "status": "ROSTER"
      },
@@ -1530,10 +1514,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "15754",
-      "status": "ROSTER"
-     },
-     {
       "id": "17075",
       "status": "ROSTER"
      },
@@ -1542,15 +1522,7 @@
       "status": "ROSTER"
      },
      {
-      "id": "17103",
-      "status": "ROSTER"
-     },
-     {
       "id": "17073",
-      "status": "ROSTER"
-     },
-     {
-      "id": "17543",
       "status": "ROSTER"
      },
      {
@@ -1567,6 +1539,34 @@
      },
      {
       "id": "17472",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17068",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17501",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17502",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17497",
+      "status": "ROSTER"
+     },
+     {
+      "id": "13772",
+      "status": "ROSTER"
+     },
+     {
+      "id": "15332",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17104",
       "status": "ROSTER"
      },
      {
@@ -1590,7 +1590,7 @@
       "status": "TAXI_SQUAD"
      },
      {
-      "id": "17068",
+      "id": "17463",
       "status": "TAXI_SQUAD"
      }
     ],

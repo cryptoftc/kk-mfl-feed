@@ -4432,7 +4432,7 @@
     "sportsdata_id": "cc9528c4-3a18-4d3f-8d8f-cfef4dcd2d38",
     "stats_global_id": "409742",
     "stats_id": "24789",
-    "team": "DAL",
+    "team": "NYG",
     "twitter_username": "Millerlite40",
     "weight": "250"
    },
@@ -4659,7 +4659,7 @@
     "sportsdata_id": "706bc0ab-7200-47e9-9b09-726110eb83dc",
     "stats_global_id": "466010",
     "stats_id": "25757",
-    "team": "FA",
+    "team": "DET",
     "twitter_username": "Bwagz54",
     "weight": "242"
    },
@@ -4787,7 +4787,6 @@
     "draft_team": "FA",
     "draft_year": "2012",
     "espn_id": "15683",
-    "fleaflicker_id": "8663",
     "height": "73",
     "id": "10976",
     "jersey": "9",
@@ -6949,7 +6948,7 @@
     "sportsdata_id": "67760ee1-c969-488f-b449-b8c37e7e32bb",
     "stats_global_id": "747918",
     "stats_id": "29356",
-    "team": "ARI",
+    "team": "FA",
     "twitter_username": "BillingsAndrew",
     "weight": "340"
    },
@@ -10715,7 +10714,7 @@
     "sportsdata_id": "7b06a505-ea09-4f2a-adad-f0f1c9b3ebc9",
     "stats_global_id": "728325",
     "stats_id": "31034",
-    "team": "IND",
+    "team": "DET",
     "weight": "267"
    },
    {
@@ -11921,7 +11920,7 @@
     "sportsdata_id": "e7f0a505-8060-403e-a3b3-9d4e88dda1dc",
     "stats_global_id": "742382",
     "stats_id": "31144",
-    "team": "PIT",
+    "team": "DAL",
     "weight": "206"
    },
    {
@@ -12602,7 +12601,7 @@
     "sportsdata_id": "7738fea8-7ea2-4c4c-b589-bca90b070819",
     "stats_global_id": "748309",
     "stats_id": "30563",
-    "team": "JAC",
+    "team": "SEA",
     "weight": "210"
    },
    {
@@ -12831,7 +12830,7 @@
     "sportsdata_id": "0042266b-cb28-4012-bfd2-06650badad97",
     "stats_global_id": "879981",
     "stats_id": "31838",
-    "team": "FA",
+    "team": "ATL",
     "weight": "230"
    },
    {
@@ -15856,7 +15855,7 @@
     "sportsdata_id": "0deb1dc9-0945-470d-8352-220d26d03d7d",
     "stats_global_id": "0",
     "stats_id": "32596",
-    "team": "WAS",
+    "team": "TBB",
     "weight": "216"
    },
    {
@@ -16167,7 +16166,7 @@
     "sportsdata_id": "e10bfeb8-ea01-47bc-bfa8-45f6dcbf71b3",
     "stats_global_id": "0",
     "stats_id": "32732",
-    "team": "CAR",
+    "team": "PHI",
     "twitter_username": "ajdillon7",
     "weight": "247"
    },
@@ -16510,7 +16509,7 @@
     "sportsdata_id": "d93dbc83-e604-4823-a24e-d162cbd8d4d9",
     "stats_global_id": "0",
     "stats_id": "32762",
-    "team": "ARI",
+    "team": "FA",
     "twitter_username": "Dev_Duv5",
     "weight": "202"
    },
@@ -16532,7 +16531,7 @@
     "sportsdata_id": "c65488d4-251e-40fc-9f32-7019bbdaf75e",
     "stats_global_id": "0",
     "stats_id": "32871",
-    "team": "ARI",
+    "team": "TEN",
     "twitter_username": "jamesproche3",
     "weight": "193"
    },
@@ -16641,7 +16640,7 @@
     "sportsdata_id": "3ae9f0fa-c711-4663-80cf-4707856c07aa",
     "stats_global_id": "0",
     "stats_id": "32887",
-    "team": "MIN",
+    "team": "FA",
     "weight": "212"
    },
    {
@@ -16810,7 +16809,7 @@
     "sportsdata_id": "7874d188-0fcd-4af9-9289-27c27e2bbd16",
     "stats_global_id": "0",
     "stats_id": "32764",
-    "team": "FA",
+    "team": "SFO",
     "twitter_username": "JosiahD5",
     "weight": "240"
    },
@@ -21431,7 +21430,7 @@
     "sportsdata_id": "8ca53dc6-9a7f-41a6-9b69-d199a6784013",
     "stats_global_id": "0",
     "stats_id": "33563",
-    "team": "NYG",
+    "team": "GBP",
     "weight": "200"
    },
    {
@@ -22055,7 +22054,7 @@
     "sportsdata_id": "d25a19a7-7de6-4476-b42a-833c8c3cb208",
     "stats_global_id": "0",
     "stats_id": "32948",
-    "team": "FA",
+    "team": "MIN",
     "weight": "227"
    },
    {
@@ -22696,7 +22695,7 @@
     "sportsdata_id": "5d4ef6da-a6b5-4d9c-adc0-28dfdbe9315e",
     "stats_global_id": "0",
     "stats_id": "34063",
-    "team": "FA",
+    "team": "CHI",
     "weight": "215"
    },
    {
@@ -26181,7 +26180,7 @@
     "sportsdata_id": "76ba8d1b-2bf2-4fa0-82aa-29a2a488cbae",
     "stats_global_id": "0",
     "stats_id": "34209",
-    "team": "FA",
+    "team": "CIN",
     "weight": "195"
    },
    {
@@ -27523,7 +27522,7 @@
     "sportsdata_id": "b2810d1e-3ea7-4907-bb34-93b40e893c08",
     "stats_global_id": "0",
     "stats_id": "40188",
-    "team": "FA",
+    "team": "BUF",
     "weight": "220"
    },
    {
@@ -28378,7 +28377,7 @@
     "sportsdata_id": "0e4f0529-f178-463e-8aa6-0b8cfa3e916f",
     "stats_global_id": "0",
     "stats_id": "40167",
-    "team": "FA",
+    "team": "PHI",
     "weight": "227"
    },
    {
@@ -28691,7 +28690,7 @@
     "sportsdata_id": "f4d8da18-8be8-470c-947c-d9fd3d85612c",
     "stats_global_id": "0",
     "stats_id": "40088",
-    "team": "JAC",
+    "team": "MIA",
     "weight": "248"
    },
    {
@@ -30669,7 +30668,7 @@
     "sportsdata_id": "2b18e3fd-9765-4644-9fc8-2f316ceda6d5",
     "stats_global_id": "0",
     "stats_id": "40209",
-    "team": "FA",
+    "team": "NYG",
     "weight": "215"
    },
    {
@@ -31449,7 +31448,7 @@
     "sportsdata_id": "60b4ded0-f321-11ed-ab27-e38fa04fd6c0",
     "stats_global_id": "0",
     "stats_id": "40696",
-    "team": "FA",
+    "team": "LAC",
     "weight": "187"
    },
    {
@@ -31829,7 +31828,7 @@
     "sportsdata_id": "664d2020-ec76-11ed-b1d3-55b3fe623f86",
     "stats_global_id": "0",
     "stats_id": "40598",
-    "team": "TEN",
+    "team": "GBP",
     "weight": "225"
    },
    {
@@ -32152,7 +32151,7 @@
     "sportsdata_id": "8a8dfad0-d314-11ec-8b77-45b1765fd110",
     "stats_global_id": "0",
     "stats_id": "34595",
-    "team": "DAL",
+    "team": "FA",
     "weight": "217"
    },
    {
@@ -35768,7 +35767,7 @@
     "sportsdata_id": "7bd0810c-c806-43b1-a793-9cd9cb33c546",
     "stats_global_id": "0",
     "stats_id": "41029",
-    "team": "TBB",
+    "team": "FA",
     "weight": "253"
    },
    {
@@ -36713,7 +36712,7 @@
     "sportsdata_id": "5eb6ff1f-98c2-499b-9d11-37c3d1173993",
     "stats_global_id": "0",
     "stats_id": "41123",
-    "team": "FA",
+    "team": "TEN",
     "weight": "230"
    },
    {
@@ -36964,7 +36963,7 @@
     "sportsdata_id": "923bd7f0-06fe-11ef-b95c-81e74d9949b8",
     "stats_global_id": "0",
     "stats_id": "41262",
-    "team": "FA",
+    "team": "MIN",
     "weight": "184"
    },
    {
@@ -37458,7 +37457,7 @@
     "sportsdata_id": "30ee4a00-04fb-11ef-bec6-79d1846dfa68",
     "stats_global_id": "0",
     "stats_id": "41133",
-    "team": "FA",
+    "team": "JAC",
     "weight": "213"
    },
    {
@@ -38142,7 +38141,7 @@
     "sportsdata_id": "770482a0-eac3-11ed-b0fb-af4f3941e6b7",
     "stats_global_id": "0",
     "stats_id": "40488",
-    "team": "FA",
+    "team": "NEP",
     "weight": "238"
    },
    {
@@ -42217,7 +42216,7 @@
     "sportsdata_id": "22b01678-952c-4923-b1a9-1249aa1e0791",
     "stats_global_id": "0",
     "stats_id": "41966",
-    "team": "FA",
+    "team": "ARI",
     "weight": "236"
    },
    {
@@ -42259,7 +42258,7 @@
     "sportsdata_id": "f4e1d4de-95e9-452e-95ab-3555989d90bb",
     "stats_global_id": "0",
     "stats_id": "42000",
-    "team": "FA",
+    "team": "NYG",
     "weight": "170"
    },
    {
@@ -44444,7 +44443,7 @@
     "rotowire_id": "18841",
     "stats_global_id": "0",
     "stats_id": "42278",
-    "team": "CIN",
+    "team": "ARI",
     "weight": "189"
    },
    {
@@ -46432,7 +46431,7 @@
     "stats_global_id": "0",
     "stats_id": "42914",
     "status": "R",
-    "team": "MIN",
+    "team": "CLE",
     "weight": "209"
    },
    {
@@ -51133,7 +51132,7 @@
     "stats_global_id": "0",
     "stats_id": "43365",
     "status": "R",
-    "team": "FA",
+    "team": "IND",
     "weight": "192"
    },
    {
@@ -52047,7 +52046,7 @@
     "weight": "315"
    }
   ],
-  "timestamp": "1796253232"
+  "timestamp": "1796463449"
  },
  "version": "1.0"
 }
