@@ -16101,7 +16101,7 @@
     "sportsdata_id": "a57b9914-4315-4295-98b4-9b348c52d6a1",
     "stats_global_id": "0",
     "stats_id": "32725",
-    "team": "DEN",
+    "team": "FA",
     "twitter_username": "jkdobbins22",
     "weight": "212"
    },
@@ -26753,7 +26753,7 @@
     "sportsdata_id": "16b730e0-cc7f-11ec-8d55-87af3a9174bd",
     "stats_global_id": "0",
     "stats_id": "34289",
-    "team": "TEN",
+    "team": "FA",
     "weight": "323"
    },
    {
@@ -44830,7 +44830,7 @@
     "rotowire_id": "19181",
     "stats_global_id": "0",
     "stats_id": "42147",
-    "team": "WAS",
+    "team": "FA",
     "weight": "295"
    },
    {
@@ -51782,7 +51782,7 @@
     "rotowire_id": "18256",
     "stats_global_id": "0",
     "stats_id": "41321",
-    "team": "CLE",
+    "team": "FA",
     "weight": "268"
    },
    {
@@ -52044,9 +52044,15 @@
     "stats_id": "41526",
     "team": "BAL",
     "weight": "315"
+   },
+   {
+    "id": "17839",
+    "name": "Ismail, Qadir",
+    "position": "TE",
+    "team": "CHI"
    }
   ],
-  "timestamp": "1796463449"
+  "timestamp": "1796592261"
  },
  "version": "1.0"
 }
