@@ -1,18 +1,18 @@
 {
- "fetched_at_utc": "2026-12-06T21:24:29Z",
+ "fetched_at_utc": "2026-12-09T13:25:02Z",
  "year": "2026",
  "league_id": "53478",
  "week_requested": "current",
  "ok": {
   "league": 6482,
-  "rosters": 26978,
-  "free_agents": 19210,
-  "injuries": 52643,
-  "standings": 1647,
-  "player_scores": 27522,
-  "nfl_schedule": 9041,
-  "players": 1249512,
-  "transactions": 192213,
+  "rosters": 26969,
+  "free_agents": 34149,
+  "injuries": 49859,
+  "standings": 1648,
+  "player_scores": 27519,
+  "nfl_schedule": 9032,
+  "players": 1251309,
+  "transactions": 192464,
   "future_picks": 13518
  },
  "failed": {}
