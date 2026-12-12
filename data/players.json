@@ -7994,7 +7994,7 @@
     "sportsdata_id": "7797f36e-87e8-4282-b6d2-bdb1774fc3b3",
     "stats_global_id": "820727",
     "stats_id": "30161",
-    "team": "FA",
+    "team": "SEA",
     "weight": "220"
    },
    {
@@ -18653,7 +18653,7 @@
     "sportsdata_id": "5e63e674-adf3-4f4e-929e-4a0ff2cfb1df",
     "stats_global_id": "0",
     "stats_id": "33348",
-    "team": "FA",
+    "team": "IND",
     "weight": "211"
    },
    {
@@ -26753,7 +26753,7 @@
     "sportsdata_id": "16b730e0-cc7f-11ec-8d55-87af3a9174bd",
     "stats_global_id": "0",
     "stats_id": "34289",
-    "team": "FA",
+    "team": "SFO",
     "weight": "323"
    },
    {
@@ -30617,6 +30617,7 @@
     "draft_round": "6",
     "draft_team": "TBB",
     "draft_year": "2023",
+    "espn_id": "4248533",
     "height": "72",
     "id": "16326",
     "jersey": "32",
@@ -30987,11 +30988,13 @@
    },
    {
     "birthdate": "995518800",
+    "cbs_id": "29106475",
     "college": "Wingate",
     "draft_pick": "6",
     "draft_round": "7",
     "draft_team": "LAR",
     "draft_year": "2023",
+    "espn_id": "5125875",
     "height": "75",
     "id": "16351",
     "jersey": "42",
@@ -36145,7 +36148,7 @@
     "sportsdata_id": "8ff249ba-9bd7-4faa-8e21-cfefabb561bb",
     "stats_global_id": "0",
     "stats_id": "41063",
-    "team": "JAC",
+    "team": "ATL",
     "weight": "227"
    },
    {
@@ -36982,7 +36985,7 @@
     "sportsdata_id": "38c63ba0-0723-11ef-acb3-9348ceb755d6",
     "stats_global_id": "0",
     "stats_id": "41336",
-    "team": "CAR",
+    "team": "JAC",
     "weight": "232"
    },
    {
@@ -52132,7 +52135,7 @@
     "weight": "226"
    }
   ],
-  "timestamp": "1796805422"
+  "timestamp": "1796891822"
  },
  "version": "1.0"
 }

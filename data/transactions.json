@@ -3,6 +3,77 @@
  "transactions": {
   "transaction": [
    {
+    "activated": "16628,",
+    "deactivated": "",
+    "franchise": "0005",
+    "timestamp": "1797077738",
+    "type": "IR"
+   },
+   {
+    "demoted": "17045,",
+    "franchise": "0005",
+    "promoted": "",
+    "timestamp": "1797077725",
+    "type": "TAXI"
+   },
+   {
+    "activated": "17045,",
+    "deactivated": "",
+    "franchise": "0005",
+    "timestamp": "1797077716",
+    "type": "IR"
+   },
+   {
+    "franchise": "0005",
+    "timestamp": "1797077692",
+    "transaction": "|9064,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "demoted": "17081,",
+    "franchise": "0005",
+    "promoted": "",
+    "timestamp": "1797077574",
+    "type": "TAXI"
+   },
+   {
+    "franchise": "0010",
+    "timestamp": "1796908718",
+    "transaction": "16680,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0010",
+    "timestamp": "1796908707",
+    "transaction": "14983,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0010",
+    "timestamp": "1796908689",
+    "transaction": "17508,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0010",
+    "timestamp": "1796908632",
+    "transaction": "17620,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "activated": "",
+    "deactivated": "16583,15255,16639,",
+    "franchise": "0010",
+    "timestamp": "1796908473",
+    "type": "IR"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1796824800",
+    "transaction": "",
+    "type": "UNLOCK_ALL_PLAYERS"
+   },
+   {
     "activated": "13674,",
     "deactivated": "",
     "franchise": "0001",
