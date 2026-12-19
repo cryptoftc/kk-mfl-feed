@@ -3,6 +3,75 @@
  "transactions": {
   "transaction": [
    {
+    "activated": "17052,",
+    "deactivated": "",
+    "franchise": "0008",
+    "timestamp": "1797615406",
+    "type": "IR"
+   },
+   {
+    "demoted": "17476,",
+    "franchise": "0008",
+    "promoted": "17478,",
+    "timestamp": "1797615227",
+    "type": "TAXI"
+   },
+   {
+    "franchise": "0001",
+    "timestamp": "1797605913",
+    "transaction": "16168,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "activated": "",
+    "deactivated": "13674,",
+    "franchise": "0001",
+    "timestamp": "1797605872",
+    "type": "IR"
+   },
+   {
+    "franchise": "0012",
+    "timestamp": "1797430076",
+    "transaction": "16732,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0002",
+    "timestamp": "1797429883",
+    "transaction": "16773,|17504,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1797429600",
+    "transaction": "",
+    "type": "UNLOCK_ALL_PLAYERS"
+   },
+   {
+    "franchise": "0002",
+    "timestamp": "1797429600",
+    "transaction": "17359,|0.00|15254,",
+    "type": "BBID_WAIVER"
+   },
+   {
+    "franchise": "0002",
+    "timestamp": "1797429600",
+    "transaction": "16896,|0.00|",
+    "type": "BBID_WAIVER"
+   },
+   {
+    "franchise": "0002",
+    "timestamp": "1797429600",
+    "transaction": "12860,|0.00|",
+    "type": "BBID_WAIVER"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1797429600",
+    "transaction": "",
+    "type": "BBID_AUTO_PROCESS_WAIVERS"
+   },
+   {
     "demoted": "",
     "franchise": "0001",
     "promoted": "17520,",

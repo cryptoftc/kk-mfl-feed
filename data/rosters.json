@@ -94,11 +94,11 @@
       "status": "ROSTER"
      },
      {
-      "id": "13674",
+      "id": "17520",
       "status": "ROSTER"
      },
      {
-      "id": "17520",
+      "id": "16168",
       "status": "ROSTER"
      },
      {
@@ -127,6 +127,10 @@
      },
      {
       "id": "14057",
+      "status": "INJURED_RESERVE"
+     },
+     {
+      "id": "13674",
       "status": "INJURED_RESERVE"
      },
      {
@@ -220,10 +224,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "17504",
-      "status": "ROSTER"
-     },
-     {
       "id": "15702",
       "status": "ROSTER"
      },
@@ -244,11 +244,23 @@
       "status": "ROSTER"
      },
      {
-      "id": "15254",
+      "id": "17192",
       "status": "ROSTER"
      },
      {
-      "id": "17192",
+      "id": "12860",
+      "status": "ROSTER"
+     },
+     {
+      "id": "16896",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17359",
+      "status": "ROSTER"
+     },
+     {
+      "id": "16773",
       "status": "ROSTER"
      },
      {
@@ -1088,10 +1100,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "17476",
-      "status": "ROSTER"
-     },
-     {
       "id": "17505",
       "status": "ROSTER"
      },
@@ -1144,15 +1152,19 @@
       "status": "ROSTER"
      },
      {
+      "id": "17478",
+      "status": "ROSTER"
+     },
+     {
+      "id": "17052",
+      "status": "ROSTER"
+     },
+     {
       "id": "17509",
       "status": "INJURED_RESERVE"
      },
      {
       "id": "17514",
-      "status": "INJURED_RESERVE"
-     },
-     {
-      "id": "17052",
       "status": "INJURED_RESERVE"
      },
      {
@@ -1180,11 +1192,11 @@
       "status": "TAXI_SQUAD"
      },
      {
-      "id": "17478",
+      "id": "17652",
       "status": "TAXI_SQUAD"
      },
      {
-      "id": "17652",
+      "id": "17476",
       "status": "TAXI_SQUAD"
      }
     ],
@@ -1701,6 +1713,10 @@
      },
      {
       "id": "16626",
+      "status": "ROSTER"
+     },
+     {
+      "id": "16732",
       "status": "ROSTER"
      },
      {
