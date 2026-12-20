@@ -3,10 +3,28 @@
  "injuries": {
   "injury": [
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 28, 2026",
+    "id": "10267",
+    "status": "Out"
+   },
+   {
     "details": "Personal",
     "exp_return": "Feb 15, 2027",
     "id": "10514",
     "status": "RETIRED"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "10948",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "11286",
+    "status": "Out"
    },
    {
     "details": "Hamstring",
@@ -58,9 +76,9 @@
    },
    {
     "details": "Back",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "11936",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "details": "Personal",
@@ -88,9 +106,9 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "12263",
-    "status": "Doubtful"
+    "status": "Out"
    },
    {
     "details": "Groin",
@@ -106,15 +124,9 @@
    },
    {
     "details": "Abdomen",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 28, 2026",
     "id": "12394",
-    "status": "Questionable"
-   },
-   {
-    "details": "Toe",
-    "exp_return": "Dec 19, 2026",
-    "id": "12698",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "details": "Achilles",
@@ -141,22 +153,10 @@
     "status": "RETIRED"
    },
    {
-    "details": "Ankle",
-    "exp_return": "Dec 19, 2026",
-    "id": "12988",
-    "status": "Questionable"
-   },
-   {
     "details": "Knee - ACL",
     "exp_return": "Feb 15, 2027",
     "id": "13113",
     "status": "IR"
-   },
-   {
-    "details": "Hip",
-    "exp_return": "Dec 20, 2026",
-    "id": "13133",
-    "status": "Questionable"
    },
    {
     "details": "Foot",
@@ -207,16 +207,22 @@
     "status": "RETIRED"
    },
    {
-    "details": "Ankle",
-    "exp_return": "Dec 20, 2026",
-    "id": "13268",
-    "status": "Questionable"
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "13270",
+    "status": "Out"
    },
    {
     "details": "Elbow",
     "exp_return": "Feb 15, 2027",
     "id": "13284",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "13288",
+    "status": "Out"
    },
    {
     "details": "Undisclosed",
@@ -333,6 +339,12 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "13744",
+    "status": "Out"
+   },
+   {
     "details": "Knee",
     "exp_return": "Jan 3, 2027",
     "id": "13748",
@@ -340,7 +352,7 @@
    },
    {
     "details": "Groin",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 26, 2026",
     "id": "13750",
     "status": "IR-R"
    },
@@ -376,7 +388,7 @@
    },
    {
     "details": "Triceps",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "13810",
     "status": "IR"
    },
@@ -411,10 +423,28 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 28, 2026",
+    "id": "13953",
+    "status": "Out"
+   },
+   {
     "details": "Personal",
     "exp_return": "Feb 15, 2027",
     "id": "13959",
     "status": "RETIRED"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "13968",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "14037",
+    "status": "Out"
    },
    {
     "details": "Elbow",
@@ -439,6 +469,12 @@
     "exp_return": "Feb 15, 2027",
     "id": "14067",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "14069",
+    "status": "Out"
    },
    {
     "details": "Foot",
@@ -549,12 +585,6 @@
     "status": "Questionable"
    },
    {
-    "details": "Hamstring",
-    "exp_return": "Dec 20, 2026",
-    "id": "14303",
-    "status": "Questionable"
-   },
-   {
     "details": "Wrist",
     "exp_return": "Dec 27, 2026",
     "id": "14328",
@@ -571,12 +601,6 @@
     "exp_return": "Feb 15, 2027",
     "id": "14370",
     "status": "IR"
-   },
-   {
-    "details": "Back",
-    "exp_return": "Dec 20, 2026",
-    "id": "14379",
-    "status": "Questionable"
    },
    {
     "details": "Shoulder",
@@ -621,6 +645,12 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "14592",
+    "status": "Out"
+   },
+   {
     "details": "Calf",
     "exp_return": "Feb 15, 2027",
     "id": "14783",
@@ -637,6 +667,12 @@
     "exp_return": "Jan 3, 2027",
     "id": "14798",
     "status": "Questionable"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "14811",
+    "status": "Out"
    },
    {
     "details": "Undisclosed",
@@ -699,6 +735,12 @@
     "status": "Out"
    },
    {
+    "details": "Back",
+    "exp_return": "Dec 20, 2026",
+    "id": "14927",
+    "status": "Questionable"
+   },
+   {
     "details": "Knee",
     "exp_return": "Feb 15, 2027",
     "id": "14930",
@@ -736,15 +778,9 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "15051",
     "status": "IR-R"
-   },
-   {
-    "details": "Knee",
-    "exp_return": "Dec 21, 2026",
-    "id": "15103",
-    "status": "Questionable"
    },
    {
     "details": "Undisclosed",
@@ -772,8 +808,14 @@
    },
    {
     "details": "Wrist",
-    "exp_return": "Dec 27, 2026",
+    "exp_return": "Jan 16, 2027",
     "id": "15244",
+    "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "15248",
     "status": "Out"
    },
    {
@@ -790,15 +832,9 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 21, 2026",
-    "id": "15259",
-    "status": "Questionable"
-   },
-   {
-    "details": "Knee",
-    "exp_return": "Dec 26, 2026",
+    "exp_return": "Jan 16, 2027",
     "id": "15292",
-    "status": "Out"
+    "status": "IR"
    },
    {
     "details": "Hamstring",
@@ -814,9 +850,9 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 19, 2026",
+    "exp_return": "Dec 25, 2026",
     "id": "15346",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "details": "Neck",
@@ -825,14 +861,8 @@
     "status": "IR-PUP"
    },
    {
-    "details": "Knee",
-    "exp_return": "Dec 20, 2026",
-    "id": "15357",
-    "status": "Questionable"
-   },
-   {
     "details": "Quadriceps",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "15361",
     "status": "IR-R"
    },
@@ -915,28 +945,10 @@
     "status": "IR"
    },
    {
-    "details": "Neck",
-    "exp_return": "Dec 20, 2026",
-    "id": "15676",
-    "status": "Questionable"
-   },
-   {
-    "details": "Groin",
-    "exp_return": "Dec 20, 2026",
-    "id": "15694",
-    "status": "IR-R"
-   },
-   {
     "details": "Undisclosed",
     "exp_return": "Feb 15, 2027",
     "id": "15699",
     "status": "IR"
-   },
-   {
-    "details": "Hamstring",
-    "exp_return": "Dec 20, 2026",
-    "id": "15716",
-    "status": "IR-R"
    },
    {
     "details": "Knee",
@@ -967,12 +979,6 @@
     "exp_return": "Feb 15, 2027",
     "id": "15757",
     "status": "IR"
-   },
-   {
-    "details": "Ribs",
-    "exp_return": "Dec 20, 2026",
-    "id": "15766",
-    "status": "Questionable"
    },
    {
     "details": "Heel",
@@ -1018,9 +1024,9 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 24, 2026",
     "id": "15812",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "details": "Groin",
@@ -1072,14 +1078,8 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 19, 2026",
+    "exp_return": "Dec 25, 2026",
     "id": "15872",
-    "status": "IR-R"
-   },
-   {
-    "details": "Toe",
-    "exp_return": "Dec 20, 2026",
-    "id": "15878",
     "status": "IR-R"
    },
    {
@@ -1098,6 +1098,12 @@
     "details": "Quadriceps",
     "exp_return": "Dec 24, 2026",
     "id": "15894",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "15902",
     "status": "Out"
    },
    {
@@ -1210,9 +1216,9 @@
    },
    {
     "details": "Back",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 24, 2026",
     "id": "16019",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "details": "Knee - MCL",
@@ -1236,7 +1242,7 @@
     "details": "Ankle",
     "exp_return": "Dec 20, 2026",
     "id": "16063",
-    "status": "IR-R"
+    "status": "Questionable"
    },
    {
     "details": "Leg",
@@ -1281,16 +1287,16 @@
     "status": "IR"
    },
    {
-    "details": "Knee",
-    "exp_return": "Dec 19, 2026",
-    "id": "16169",
-    "status": "Questionable"
-   },
-   {
     "details": "Neck",
     "exp_return": "Feb 15, 2027",
     "id": "16184",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 24, 2026",
+    "id": "16193",
+    "status": "Out"
    },
    {
     "details": "Ankle",
@@ -1330,9 +1336,9 @@
    },
    {
     "details": "Hamstring",
-    "exp_return": "Dec 26, 2026",
+    "exp_return": "Feb 15, 2027",
     "id": "16220",
-    "status": "Out"
+    "status": "IR"
    },
    {
     "details": "Knee - MCL",
@@ -1344,12 +1350,6 @@
     "details": "Undisclosed",
     "exp_return": "Dec 27, 2026",
     "id": "16231",
-    "status": "Questionable"
-   },
-   {
-    "details": "Hand",
-    "exp_return": "Dec 20, 2026",
-    "id": "16236",
     "status": "Questionable"
    },
    {
@@ -1420,9 +1420,9 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 25, 2026",
+    "exp_return": "Jan 16, 2027",
     "id": "16324",
-    "status": "Out"
+    "status": "IR"
    },
    {
     "details": "Knee",
@@ -1443,12 +1443,6 @@
     "status": "IR"
    },
    {
-    "details": "Foot",
-    "exp_return": "Dec 20, 2026",
-    "id": "16352",
-    "status": "Questionable"
-   },
-   {
     "details": "Wrist",
     "exp_return": "Feb 15, 2027",
     "id": "16364",
@@ -1467,10 +1461,10 @@
     "status": "IR"
    },
    {
-    "details": "Concussion",
-    "exp_return": "Dec 20, 2026",
-    "id": "16395",
-    "status": "Questionable"
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "16403",
+    "status": "Out"
    },
    {
     "details": "Knee",
@@ -1498,21 +1492,15 @@
    },
    {
     "details": "Foot",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "16463",
-    "status": "Questionable"
-   },
-   {
-    "details": "Undisclosed",
-    "exp_return": "Dec 20, 2026",
-    "id": "16492",
     "status": "Out"
    },
    {
-    "details": "Hip",
-    "exp_return": "Dec 20, 2026",
-    "id": "16513",
-    "status": "Questionable"
+    "details": "Undisclosed",
+    "exp_return": "Dec 27, 2026",
+    "id": "16492",
+    "status": "Out"
    },
    {
     "details": "Knee",
@@ -1551,6 +1539,12 @@
     "status": "Out"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "16604",
+    "status": "Out"
+   },
+   {
     "details": "Knee - MCL",
     "exp_return": "Dec 25, 2026",
     "id": "16608",
@@ -1558,9 +1552,9 @@
    },
    {
     "details": "Knee",
-    "exp_return": "Dec 27, 2026",
+    "exp_return": "Jan 16, 2027",
     "id": "16621",
-    "status": "Out"
+    "status": "IR"
    },
    {
     "details": "Knee - PCL",
@@ -1689,12 +1683,6 @@
     "status": "IR-PUP"
    },
    {
-    "details": "Hamstring",
-    "exp_return": "Dec 27, 2026",
-    "id": "16711",
-    "status": "Questionable"
-   },
-   {
     "details": "Hand",
     "exp_return": "Feb 15, 2027",
     "id": "16712",
@@ -1726,9 +1714,9 @@
    },
    {
     "details": "Oblique",
-    "exp_return": "Dec 19, 2026",
+    "exp_return": "Dec 25, 2026",
     "id": "16734",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "details": "Neck",
@@ -1749,16 +1737,16 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "16756",
+    "status": "Out"
+   },
+   {
     "details": "Knee - MCL",
     "exp_return": "Dec 27, 2026",
     "id": "16757",
     "status": "Out"
-   },
-   {
-    "details": "Shoulder",
-    "exp_return": "Dec 21, 2026",
-    "id": "16759",
-    "status": "Questionable"
    },
    {
     "details": "Undisclosed",
@@ -1773,12 +1761,6 @@
     "status": "Out"
    },
    {
-    "details": "Hamstring",
-    "exp_return": "Dec 20, 2026",
-    "id": "16776",
-    "status": "Questionable"
-   },
-   {
     "details": "Pectoral",
     "exp_return": "Dec 26, 2026",
     "id": "16780",
@@ -1786,9 +1768,15 @@
    },
    {
     "details": "Groin",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "16793",
     "status": "IR-R"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "16799",
+    "status": "Out"
    },
    {
     "details": "Knee - ACL",
@@ -1857,12 +1845,6 @@
     "status": "IR"
    },
    {
-    "details": "Illness",
-    "exp_return": "Dec 20, 2026",
-    "id": "16911",
-    "status": "Questionable"
-   },
-   {
     "details": "Ankle",
     "exp_return": "Dec 28, 2026",
     "id": "16928",
@@ -1882,7 +1864,7 @@
    },
    {
     "details": "Quadriceps",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "17011",
     "status": "Questionable"
    },
@@ -1902,6 +1884,12 @@
     "details": "Shoulder - AC Joint",
     "exp_return": "Dec 27, 2026",
     "id": "17039",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17040",
     "status": "Out"
    },
    {
@@ -1930,14 +1918,20 @@
    },
    {
     "details": "Ankle",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "17059",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "details": "Back",
     "exp_return": "Dec 27, 2026",
     "id": "17072",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17076",
     "status": "Out"
    },
    {
@@ -2007,12 +2001,6 @@
     "status": "IR"
    },
    {
-    "details": "Foot",
-    "exp_return": "Dec 20, 2026",
-    "id": "17120",
-    "status": "Questionable"
-   },
-   {
     "details": "Knee - ACL",
     "exp_return": "Feb 15, 2027",
     "id": "17122",
@@ -2035,6 +2023,12 @@
     "exp_return": "Jan 3, 2027",
     "id": "17137",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "17139",
+    "status": "Out"
    },
    {
     "details": "Lower Leg",
@@ -2065,12 +2059,6 @@
     "exp_return": "Feb 15, 2027",
     "id": "17161",
     "status": "IR"
-   },
-   {
-    "details": "Hip",
-    "exp_return": "Dec 20, 2026",
-    "id": "17162",
-    "status": "Questionable"
    },
    {
     "details": "Hamstring",
@@ -2127,22 +2115,22 @@
     "status": "IR"
    },
    {
-    "details": "Ankle",
-    "exp_return": "Dec 19, 2026",
-    "id": "17197",
-    "status": "Questionable"
-   },
-   {
     "details": "Groin",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "17202",
-    "status": "Doubtful"
+    "status": "Out"
    },
    {
     "details": "Ankle",
     "exp_return": "Dec 21, 2026",
     "id": "17203",
     "status": "Questionable"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17204",
+    "status": "Out"
    },
    {
     "details": "Calf",
@@ -2181,10 +2169,10 @@
     "status": "Questionable"
    },
    {
-    "details": "Groin",
-    "exp_return": "Dec 20, 2026",
-    "id": "17222",
-    "status": "IR-R"
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "17224",
+    "status": "Out"
    },
    {
     "details": "Concussion",
@@ -2217,6 +2205,18 @@
     "status": "Out"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17236",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17237",
+    "status": "Out"
+   },
+   {
     "details": "Foot",
     "exp_return": "Feb 15, 2027",
     "id": "17253",
@@ -2224,7 +2224,7 @@
    },
    {
     "details": "Groin",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 28, 2026",
     "id": "17257",
     "status": "IR-R"
    },
@@ -2259,6 +2259,12 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17357",
+    "status": "Out"
+   },
+   {
     "details": "Concussion",
     "exp_return": "Dec 27, 2026",
     "id": "17368",
@@ -2269,12 +2275,6 @@
     "exp_return": "Feb 15, 2027",
     "id": "17382",
     "status": "Out"
-   },
-   {
-    "details": "Illness",
-    "exp_return": "Dec 20, 2026",
-    "id": "17390",
-    "status": "Questionable"
    },
    {
     "details": "Personal",
@@ -2307,8 +2307,14 @@
     "status": "Questionable"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17468",
+    "status": "Out"
+   },
+   {
     "details": "Ankle",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "17472",
     "status": "IR-R"
    },
@@ -2325,12 +2331,6 @@
     "status": "RETIRED"
    },
    {
-    "details": "Illness",
-    "exp_return": "Dec 21, 2026",
-    "id": "17480",
-    "status": "Questionable"
-   },
-   {
     "details": "Knee",
     "exp_return": "Dec 26, 2026",
     "id": "17481",
@@ -2341,6 +2341,12 @@
     "exp_return": "Dec 27, 2026",
     "id": "17484",
     "status": "Questionable"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17486",
+    "status": "Out"
    },
    {
     "details": "Neck",
@@ -2367,22 +2373,16 @@
     "status": "IR"
    },
    {
-    "details": "Concussion",
-    "exp_return": "Dec 20, 2026",
-    "id": "17500",
-    "status": "Questionable"
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "17508",
+    "status": "Out"
    },
    {
     "details": "Knee",
     "exp_return": "Feb 15, 2027",
     "id": "17509",
     "status": "IR"
-   },
-   {
-    "details": "Knee - Meniscus",
-    "exp_return": "Dec 20, 2026",
-    "id": "17512",
-    "status": "Questionable"
    },
    {
     "details": "Foot",
@@ -2401,6 +2401,12 @@
     "exp_return": "Jan 3, 2027",
     "id": "17516",
     "status": "Questionable"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17519",
+    "status": "Out"
    },
    {
     "details": "Undisclosed",
@@ -2481,10 +2487,22 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17602",
+    "status": "Out"
+   },
+   {
     "details": "Hamstring",
     "exp_return": "Dec 25, 2026",
     "id": "17609",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17610",
+    "status": "Out"
    },
    {
     "details": "Knee - Meniscus",
@@ -2505,8 +2523,14 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17620",
+    "status": "Out"
+   },
+   {
     "details": "Ankle",
-    "exp_return": "Dec 20, 2026",
+    "exp_return": "Dec 27, 2026",
     "id": "17625",
     "status": "IR-R"
    },
@@ -2517,10 +2541,40 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17634",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17637",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "17646",
+    "status": "Out"
+   },
+   {
     "details": "Knee - ACL",
     "exp_return": "Feb 15, 2027",
     "id": "17647",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17652",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 24, 2026",
+    "id": "17654",
+    "status": "Out"
    },
    {
     "details": "Calf",
@@ -2535,10 +2589,28 @@
     "status": "IR-R"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17657",
+    "status": "Out"
+   },
+   {
     "details": "Undisclosed",
     "exp_return": "Feb 15, 2027",
     "id": "17663",
     "status": "IR-NFI"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "17666",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17671",
+    "status": "Out"
    },
    {
     "details": "Knee",
@@ -2553,10 +2625,34 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17677",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "17679",
+    "status": "Out"
+   },
+   {
     "details": "Pectoral",
     "exp_return": "Feb 15, 2027",
     "id": "17681",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "17682",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17685",
+    "status": "Out"
    },
    {
     "details": "Knee",
@@ -2577,6 +2673,12 @@
     "status": "IR"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "17691",
+    "status": "Out"
+   },
+   {
     "details": "Knee",
     "exp_return": "Jan 16, 2027",
     "id": "17695",
@@ -2595,10 +2697,22 @@
     "status": "Questionable"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "17709",
+    "status": "Out"
+   },
+   {
     "details": "Knee",
     "exp_return": "Feb 15, 2027",
     "id": "17710",
     "status": "IR"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17713",
+    "status": "Out"
    },
    {
     "details": "Undisclosed",
@@ -2610,6 +2724,12 @@
     "details": "Undisclosed",
     "exp_return": "Jan 16, 2027",
     "id": "17734",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 28, 2026",
+    "id": "17736",
     "status": "Out"
    },
    {
@@ -2625,6 +2745,12 @@
     "status": "Questionable"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17743",
+    "status": "Out"
+   },
+   {
     "details": "Undisclosed",
     "exp_return": "Jan 16, 2027",
     "id": "17747",
@@ -2637,10 +2763,40 @@
     "status": "Questionable"
    },
    {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17764",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 26, 2026",
+    "id": "17772",
+    "status": "Out"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 27, 2026",
+    "id": "17773",
+    "status": "Out"
+   },
+   {
     "details": "Ankle",
     "exp_return": "Dec 27, 2026",
     "id": "17785",
     "status": "IR"
+   },
+   {
+    "details": "Illness",
+    "exp_return": "Dec 21, 2026",
+    "id": "17790",
+    "status": "Questionable"
+   },
+   {
+    "details": "Coach's Decision",
+    "exp_return": "Dec 25, 2026",
+    "id": "17795",
+    "status": "Out"
    },
    {
     "details": "Knee",
@@ -2679,7 +2835,7 @@
     "status": "Questionable"
    }
   ],
-  "timestamp": "1797655624",
+  "timestamp": "1797787763",
   "week": "15"
  },
  "version": "1.0"
