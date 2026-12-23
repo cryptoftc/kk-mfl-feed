@@ -52217,24 +52217,55 @@
     "weight": "265"
    },
    {
+    "birthdate": "998197200",
+    "college": "Toledo",
+    "draft_team": "FA",
+    "draft_year": "2025",
+    "espn_id": "4431145",
+    "height": "72",
     "id": "17848",
+    "jersey": "43",
     "name": "Hook, Maxen",
     "position": "S",
-    "team": "SEA"
+    "rotowire_id": "18629",
+    "stats_global_id": "0",
+    "team": "SEA",
+    "weight": "205"
    },
    {
+    "birthdate": "1017205200",
+    "college": "Iowa",
+    "draft_team": "FA",
+    "draft_year": "2026",
+    "espn_id": "5150662",
+    "height": "76",
     "id": "17849",
+    "jersey": "43",
     "name": "Large, Hayden",
     "position": "TE",
+    "rotowire_id": "19682",
+    "stats_global_id": "0",
     "status": "R",
-    "team": "CHI"
+    "team": "CHI",
+    "weight": "250"
    },
    {
+    "birthdate": "1045371600",
+    "college": "Vanderbilt",
+    "draft_team": "FA",
+    "draft_year": "2026",
+    "espn_id": "4682641",
+    "height": "72",
     "id": "17850",
+    "jersey": "36",
     "name": "Sewell, Marlen",
     "position": "S",
+    "rotowire_id": "20010",
+    "stats_global_id": "0",
+    "stats_id": "43282",
     "status": "R",
-    "team": "CHI"
+    "team": "CHI",
+    "weight": "199"
    }
   ],
   "timestamp": "1797755822"
