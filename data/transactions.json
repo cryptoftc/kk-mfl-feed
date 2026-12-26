@@ -3,6 +3,131 @@
  "transactions": {
   "transaction": [
    {
+    "franchise": "0005",
+    "timestamp": "1798247506",
+    "transaction": "9064,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "demoted": "17504,",
+    "franchise": "0005",
+    "promoted": "",
+    "timestamp": "1798247465",
+    "type": "TAXI"
+   },
+   {
+    "franchise": "0005",
+    "timestamp": "1798247451",
+    "transaction": "17504,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0005",
+    "timestamp": "1798246952",
+    "transaction": "15795,|",
+    "type": "FREE_AGENT"
+   },
+   {
+    "activated": "",
+    "deactivated": "16161,16212,",
+    "franchise": "0005",
+    "timestamp": "1798246287",
+    "type": "IR"
+   },
+   {
+    "demoted": "17505,17476,",
+    "franchise": "0008",
+    "promoted": "17500,17474,",
+    "timestamp": "1798222623",
+    "type": "TAXI"
+   },
+   {
+    "demoted": "",
+    "franchise": "0007",
+    "promoted": "17059,",
+    "timestamp": "1798220557",
+    "type": "TAXI"
+   },
+   {
+    "demoted": "",
+    "franchise": "0005",
+    "promoted": "17045,",
+    "timestamp": "1798153182",
+    "type": "TAXI"
+   },
+   {
+    "activated": "",
+    "deactivated": "16169,",
+    "franchise": "0005",
+    "timestamp": "1798153171",
+    "type": "IR"
+   },
+   {
+    "activated": "",
+    "deactivated": "15752,",
+    "franchise": "0007",
+    "timestamp": "1798143207",
+    "type": "IR"
+   },
+   {
+    "franchise": "0001",
+    "timestamp": "1798077381",
+    "transaction": "12155,|16168,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "0002",
+    "timestamp": "1798077235",
+    "transaction": "17036,|14834,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "activated": "16678,",
+    "deactivated": "",
+    "franchise": "0002",
+    "timestamp": "1798076989",
+    "type": "IR"
+   },
+   {
+    "demoted": "17038,",
+    "franchise": "0002",
+    "promoted": "16586,",
+    "timestamp": "1798076970",
+    "type": "TAXI"
+   },
+   {
+    "activated": "13674,",
+    "deactivated": "13595,",
+    "franchise": "0001",
+    "timestamp": "1798068926",
+    "type": "IR"
+   },
+   {
+    "activated": "15749,",
+    "deactivated": "13604,",
+    "franchise": "0005",
+    "timestamp": "1798060678",
+    "type": "IR"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1798034400",
+    "transaction": "",
+    "type": "UNLOCK_ALL_PLAYERS"
+   },
+   {
+    "franchise": "0002",
+    "timestamp": "1798034400",
+    "transaction": "14834,|0.00|16896,",
+    "type": "BBID_WAIVER"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1798034400",
+    "transaction": "",
+    "type": "BBID_AUTO_PROCESS_WAIVERS"
+   },
+   {
     "activated": "15694,",
     "deactivated": "",
     "franchise": "0003",
