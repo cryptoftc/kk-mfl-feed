@@ -962,10 +962,6 @@
       "status": "ROSTER"
      },
      {
-      "id": "14840",
-      "status": "ROSTER"
-     },
-     {
       "id": "16616",
       "status": "ROSTER"
      },
@@ -1034,6 +1030,10 @@
       "status": "INJURED_RESERVE"
      },
      {
+      "id": "14840",
+      "status": "INJURED_RESERVE"
+     },
+     {
       "id": "16635",
       "status": "TAXI_SQUAD"
      },
@@ -1051,6 +1051,14 @@
      },
      {
       "id": "17035",
+      "status": "TAXI_SQUAD"
+     },
+     {
+      "id": "17529",
+      "status": "TAXI_SQUAD"
+     },
+     {
+      "id": "17205",
       "status": "TAXI_SQUAD"
      }
     ],

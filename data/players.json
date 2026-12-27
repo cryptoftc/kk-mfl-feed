@@ -12522,7 +12522,7 @@
     "sportsdata_id": "0a63f97d-9cc2-44d0-b65a-ac2e78db73f9",
     "stats_global_id": "1115407",
     "stats_id": "31321",
-    "team": "FA",
+    "team": "NYG",
     "weight": "205"
    },
    {
@@ -12742,7 +12742,7 @@
     "sportsdata_id": "57a21028-b3a1-494b-ade8-7e94c7108823",
     "stats_global_id": "834674",
     "stats_id": "31534",
-    "team": "CIN",
+    "team": "FA",
     "weight": "186"
    },
    {
@@ -13828,7 +13828,7 @@
     "sportsdata_id": "9da6119d-b135-4b90-9f9d-7d08ab00b15d",
     "stats_global_id": "867700",
     "stats_id": "31860",
-    "team": "IND",
+    "team": "FA",
     "weight": "295"
    },
    {
@@ -22998,7 +22998,7 @@
     "sportsdata_id": "2e808f70-d3a3-11ec-96a0-c3471a31202c",
     "stats_global_id": "0",
     "stats_id": "34551",
-    "team": "SFO",
+    "team": "SEA",
     "weight": "204"
    },
    {
@@ -23433,6 +23433,27 @@
     "stats_id": "34088",
     "team": "NEP",
     "weight": "204"
+   },
+   {
+    "birthdate": "948776400",
+    "cbs_id": "2962352",
+    "college": "Texas Tech",
+    "draft_pick": "20",
+    "draft_round": "4",
+    "draft_team": "MIA",
+    "draft_year": "2022",
+    "espn_id": "4362186",
+    "height": "74",
+    "id": "15780",
+    "jersey": "84",
+    "name": "Ezukanma, Erik",
+    "position": "WR",
+    "rotowire_id": "15815",
+    "sportsdata_id": "7934c2db-a5f1-404c-a313-74a8aacd5946",
+    "stats_global_id": "0",
+    "stats_id": "34081",
+    "team": "PHI",
+    "weight": "210"
    },
    {
     "birthdate": "922942800",
@@ -26056,7 +26077,7 @@
     "sportsdata_id": "fcb29e07-4978-4271-8ce0-53f4fcbd9517",
     "stats_global_id": "0",
     "stats_id": "34190",
-    "team": "GBP",
+    "team": "FA",
     "weight": "346"
    },
    {
@@ -51382,7 +51403,7 @@
     "rotowire_id": "17502",
     "stats_global_id": "0",
     "stats_id": "40522",
-    "team": "FA",
+    "team": "MIA",
     "weight": "230"
    },
    {
@@ -52318,7 +52339,7 @@
     "team": "MIA"
    }
   ],
-  "timestamp": "1798101423"
+  "timestamp": "1798360623"
  },
  "version": "1.0"
 }
