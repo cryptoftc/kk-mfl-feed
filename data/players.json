@@ -6036,7 +6036,7 @@
     "sportsdata_id": "48dca4c3-c6ac-4122-aee6-26f7cd259824",
     "stats_global_id": "607147",
     "stats_id": "28410",
-    "team": "FA",
+    "team": "CIN",
     "twitter_username": "Bud_Dupree",
     "weight": "269"
    },
@@ -7166,7 +7166,7 @@
     "espn_id": "3115914",
     "height": "77",
     "id": "12744",
-    "jersey": "53",
+    "jersey": "52",
     "name": "Ward, Jihad",
     "position": "DT",
     "rotowire_id": "10891",
@@ -21369,7 +21369,7 @@
     "sportsdata_id": "a72561d6-fd30-4910-ac44-eb9416e792ea",
     "stats_global_id": "0",
     "stats_id": "33554",
-    "team": "FA",
+    "team": "JAC",
     "weight": "195"
    },
    {
@@ -50817,6 +50817,7 @@
     "position": "WR",
     "rotowire_id": "19989",
     "stats_global_id": "0",
+    "stats_id": "43059",
     "status": "R",
     "team": "DAL",
     "weight": "204"
@@ -52312,9 +52313,11 @@
    {
     "birthdate": "1022040000",
     "cbs_id": "3162045",
+    "college": "LSU",
     "draft_team": "FA",
     "draft_year": "2025",
     "espn_id": "4429036",
+    "height": "74",
     "id": "17852",
     "jersey": "43",
     "name": "Burns, Major",
@@ -52322,13 +52325,17 @@
     "rotowire_id": "19011",
     "stats_global_id": "0",
     "stats_id": "42046",
-    "team": "MIA"
+    "team": "MIA",
+    "weight": "207"
    },
    {
     "birthdate": "983250000",
     "cbs_id": "3173113",
+    "college": "Utah",
     "draft_team": "FA",
     "draft_year": "2025",
+    "espn_id": "4695607",
+    "height": "75",
     "id": "17853",
     "jersey": "95",
     "name": "Tafuna, Junior",
@@ -52336,10 +52343,77 @@
     "rotowire_id": "18711",
     "stats_global_id": "0",
     "stats_id": "42366",
-    "team": "MIA"
+    "team": "MIA",
+    "weight": "305"
+   },
+   {
+    "birthdate": "1000011600",
+    "college": "Northwestern",
+    "draft_team": "FA",
+    "draft_year": "2025",
+    "espn_id": "4429053",
+    "height": "70",
+    "id": "17856",
+    "jersey": "82",
+    "name": "Henning, A.J.",
+    "position": "WR",
+    "rotowire_id": "18447",
+    "stats_global_id": "0",
+    "team": "MIA",
+    "weight": "192"
+   },
+   {
+    "birthdate": "1001134800",
+    "college": "Marshall",
+    "draft_team": "FA",
+    "draft_year": "2024",
+    "espn_id": "4566165",
+    "height": "72",
+    "id": "17857",
+    "jersey": "36",
+    "name": "Roberts, J.J.",
+    "position": "S",
+    "rotowire_id": "19064",
+    "stats_global_id": "0",
+    "team": "TBB",
+    "weight": "195"
+   },
+   {
+    "birthdate": "1031716800",
+    "college": "UL Monroe",
+    "draft_team": "FA",
+    "draft_year": "2026",
+    "espn_id": "4880312",
+    "height": "73",
+    "id": "17858",
+    "jersey": "19",
+    "name": "Perkins-McAllister, D'Arco",
+    "position": "CB",
+    "rotowire_id": "20002",
+    "stats_global_id": "0",
+    "status": "R",
+    "team": "KCC",
+    "weight": "195"
+   },
+   {
+    "birthdate": "1031112000",
+    "college": "Kansas",
+    "draft_team": "FA",
+    "draft_year": "2026",
+    "espn_id": "4689364",
+    "height": "75",
+    "id": "17859",
+    "jersey": "95",
+    "name": "Dunn, Tommy",
+    "position": "DT",
+    "rotowire_id": "19990",
+    "stats_global_id": "0",
+    "status": "R",
+    "team": "DAL",
+    "weight": "291"
    }
   ],
-  "timestamp": "1798360623"
+  "timestamp": "1798447022"
  },
  "version": "1.0"
 }

@@ -3,6 +3,32 @@
  "transactions": {
   "transaction": [
    {
+    "activated": "15730,",
+    "deactivated": "16222,",
+    "franchise": "0004",
+    "timestamp": "1798554425",
+    "type": "IR"
+   },
+   {
+    "activated": "16161,16212,16169,",
+    "deactivated": "15749,",
+    "franchise": "0005",
+    "timestamp": "1798536229",
+    "type": "IR"
+   },
+   {
+    "franchise": "0005",
+    "timestamp": "1798536195",
+    "transaction": "|15795,9064,",
+    "type": "FREE_AGENT"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1798509600",
+    "transaction": "",
+    "type": "LOCK_ALL_PLAYERS"
+   },
+   {
     "demoted": "17205,",
     "franchise": "0007",
     "promoted": "",
