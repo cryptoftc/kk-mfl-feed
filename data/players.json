@@ -9408,7 +9408,7 @@
     "sportsdata_id": "825fe252-36b9-48d9-a845-29114c5aae8a",
     "stats_global_id": "745741",
     "stats_id": "30276",
-    "team": "BUF",
+    "team": "CHI",
     "weight": "223"
    },
    {
@@ -11133,7 +11133,7 @@
     "sportsdata_id": "bb9db665-7f9f-425d-9e4b-df78c65c8b97",
     "stats_global_id": "884954",
     "stats_id": "31038",
-    "team": "FA",
+    "team": "KCC",
     "weight": "207"
    },
    {
@@ -12742,7 +12742,7 @@
     "sportsdata_id": "57a21028-b3a1-494b-ade8-7e94c7108823",
     "stats_global_id": "834674",
     "stats_id": "31534",
-    "team": "FA",
+    "team": "CIN",
     "weight": "186"
    },
    {
@@ -13828,7 +13828,7 @@
     "sportsdata_id": "9da6119d-b135-4b90-9f9d-7d08ab00b15d",
     "stats_global_id": "867700",
     "stats_id": "31860",
-    "team": "FA",
+    "team": "WAS",
     "weight": "295"
    },
    {
@@ -16663,7 +16663,7 @@
     "sportsdata_id": "3ae9f0fa-c711-4663-80cf-4707856c07aa",
     "stats_global_id": "0",
     "stats_id": "32887",
-    "team": "FA",
+    "team": "WAS",
     "weight": "212"
    },
    {
@@ -18060,7 +18060,7 @@
     "sportsdata_id": "e1072f9a-86f7-4d01-89a6-33fe0186f232",
     "stats_global_id": "0",
     "stats_id": "32833",
-    "team": "NEP",
+    "team": "JAC",
     "twitter_username": "ThePremier20",
     "weight": "189"
    },
@@ -18885,7 +18885,7 @@
     "sportsdata_id": "7a51270b-cbdf-451e-a9e7-0f0b23435dd0",
     "stats_global_id": "0",
     "stats_id": "33319",
-    "team": "DET",
+    "team": "SEA",
     "weight": "192"
    },
    {
@@ -20424,7 +20424,7 @@
     "sportsdata_id": "91e004b5-8a40-45cc-8246-a34faca1ee64",
     "stats_global_id": "0",
     "stats_id": "33416",
-    "team": "DET",
+    "team": "FA",
     "weight": "270"
    },
    {
@@ -26077,7 +26077,7 @@
     "sportsdata_id": "fcb29e07-4978-4271-8ce0-53f4fcbd9517",
     "stats_global_id": "0",
     "stats_id": "34190",
-    "team": "FA",
+    "team": "ATL",
     "weight": "346"
    },
    {
@@ -27496,6 +27496,7 @@
     "draft_round": "4",
     "draft_team": "LAR",
     "draft_year": "2023",
+    "espn_id": "4259553",
     "height": "71",
     "id": "16153",
     "jersey": "13",
@@ -31592,7 +31593,7 @@
     "sportsdata_id": "0ac39560-e760-11ed-ad1e-4d786886cff5",
     "stats_global_id": "0",
     "stats_id": "40313",
-    "team": "CIN",
+    "team": "FA",
     "weight": "205"
    },
    {
@@ -34328,7 +34329,7 @@
     "sportsdata_id": "9ceab470-1739-49d7-b605-f3906a63f7c7",
     "stats_global_id": "0",
     "stats_id": "40941",
-    "team": "LAC",
+    "team": "PHI",
     "weight": "247"
    },
    {
@@ -36528,7 +36529,7 @@
     "sportsdata_id": "709bd5ab-4e34-49fa-9203-f4dacfb5e226",
     "stats_global_id": "0",
     "stats_id": "41114",
-    "team": "FA",
+    "team": "WAS",
     "weight": "200"
    },
    {
@@ -36955,7 +36956,7 @@
     "sportsdata_id": "687dea60-07cc-11ef-ad8e-ffa665412428",
     "stats_global_id": "0",
     "stats_id": "41465",
-    "team": "FA",
+    "team": "GBP",
     "weight": "241"
    },
    {
@@ -37354,7 +37355,7 @@
     "sportsdata_id": "e95a83c0-e6f6-11ed-88d6-7977d3a68019",
     "stats_global_id": "0",
     "stats_id": "40299",
-    "team": "SEA",
+    "team": "PHI",
     "weight": "220"
    },
    {
@@ -43330,7 +43331,7 @@
     "sportsdata_id": "24597d60-247a-11f0-8324-3170fad3f2ab",
     "stats_global_id": "0",
     "stats_id": "42194",
-    "team": "FA",
+    "team": "PHI",
     "weight": "206"
    },
    {
@@ -46751,7 +46752,7 @@
     "stats_global_id": "0",
     "stats_id": "42764",
     "status": "R",
-    "team": "MIA",
+    "team": "TEN",
     "weight": "241"
    },
    {
@@ -51329,7 +51330,7 @@
     "rotowire_id": "18166",
     "stats_global_id": "0",
     "stats_id": "41504",
-    "team": "NOS",
+    "team": "MIA",
     "weight": "184"
    },
    {
@@ -51833,7 +51834,7 @@
     "rotowire_id": "18202",
     "stats_global_id": "0",
     "stats_id": "41355",
-    "team": "TEN",
+    "team": "IND",
     "weight": "230"
    },
    {
@@ -52348,6 +52349,7 @@
    },
    {
     "birthdate": "1000011600",
+    "cbs_id": "3169276",
     "college": "Northwestern",
     "draft_team": "FA",
     "draft_year": "2025",
@@ -52359,6 +52361,7 @@
     "position": "WR",
     "rotowire_id": "18447",
     "stats_global_id": "0",
+    "stats_id": "42163",
     "team": "MIA",
     "weight": "192"
    },
@@ -52380,6 +52383,7 @@
    },
    {
     "birthdate": "1031716800",
+    "cbs_id": "26736711",
     "college": "UL Monroe",
     "draft_team": "FA",
     "draft_year": "2026",
@@ -52391,12 +52395,14 @@
     "position": "CB",
     "rotowire_id": "20002",
     "stats_global_id": "0",
+    "stats_id": "43264",
     "status": "R",
     "team": "KCC",
     "weight": "195"
    },
    {
     "birthdate": "1031112000",
+    "cbs_id": "26697957",
     "college": "Kansas",
     "draft_team": "FA",
     "draft_year": "2026",
@@ -52408,12 +52414,13 @@
     "position": "DT",
     "rotowire_id": "19990",
     "stats_global_id": "0",
+    "stats_id": "43072",
     "status": "R",
     "team": "DAL",
     "weight": "291"
    }
   ],
-  "timestamp": "1798447022"
+  "timestamp": "1798706222"
  },
  "version": "1.0"
 }
